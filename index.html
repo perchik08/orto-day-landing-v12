@@ -9,7 +9,12 @@
       <meta name="description" content="OrtoDay connects patients in Krasnodar with modern prosthetics solutions, offering guidance on free government assistance, home consultations, and comprehensive support." />
       <meta name="robots" content="noindex, nofollow" />
       <style>html, body { height: 100%; margin: 0; } #root { height: 100%; }</style>
-      
+      <script>
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') document.documentElement.classList.add('dark');
+        } catch (e) {}
+      </script>
     </head>
 
     <body>
